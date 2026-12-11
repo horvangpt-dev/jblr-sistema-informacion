@@ -311,6 +311,29 @@
       "role": "BIBLIOGRAPHIC_CITATION_METADATA",
       "sha256": "3c7ead34fd86f7059e0294d1b78f850a629642cc4d6d3a65547a6cb5881f205e",
       "separate_documentary_identity": false
+    },
+    {
+      "source_drive_id": "10bSADltkCMbbHqwXrkKgHZ8VzeeA8lGD",
+      "relation_to_LIB_FILE_ID": "JBLR-LIB-00000899",
+      "role": "VERBATIM_SECTION_EXCERPT_OF_LEGISLATION_CONSOLIDATED",
+      "display_title": "Registro Riojano de Especies Silvestres en Régimen de Protección Especial · Flora vascular",
+      "file_name": "Anexo_Flora_Vascular_Registro_Riojano_BOE.pdf",
+      "page_range_in_consolidated_source": "64-66",
+      "extraction_scope": "Complete Flora Vascular table; boundary pages also contain fragments of bryophytes and insects.",
+      "original_source": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-4327#an",
+      "legal_reference": "Ley 2/2023 de biodiversidad y patrimonio natural de La Rioja, BOE-A-2023-4327; consolidated BOE text last updated 2025-05-26 (informative; consult official promulgations for legal effect).",
+      "drive_parent_folder_id": "1GgTXfoouO7fuLkPuNmmF9Yhe3tuPyyPc",
+      "bytes": 1072413,
+      "sha256": "a16f6985483675723e4b49d26f72228c650bb7d79a7169b998bca895b14d45d9",
+      "md5": "cc2d8dfdeb4391d9a67ea9bff130ec81",
+      "duplicate_pdf_created": false,
+      "source_file_retained_in_place": true,
+      "separate_documentary_identity": false,
+      "registered_as": "SAME_LEGAL_WORK_LINKED_EXCERPT_NO_NEW_LIB",
+      "verification_date": "2026-12-11",
+      "bibliographic_scope_note": "The table concerns Register membership, whether or not catalog threat category is specified; not a complete checklist of La Rioja flora. Distinct from Lista Patrón.",
+      "authority_reference": "JBLR-07-REGISTRO-FLORA-RIOJA-20261211-01",
+      "no_crosswalk_or_taxonomic_processing": true
     }
   ],
   "physical_verification": {
