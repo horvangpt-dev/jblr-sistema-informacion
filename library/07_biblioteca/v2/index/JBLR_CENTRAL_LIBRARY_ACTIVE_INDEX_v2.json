@@ -3,9 +3,9 @@
   "index_name": "JBLR_CENTRAL_LIBRARY_ACTIVE_INDEX",
   "status": "ACTIVE_LOGICAL_SEGMENTED_INDEX",
   "authority": "07_LIBRARY_FINAL_IDENTITY_AUTHORITY",
-  "high_watermark_LIB_FILE_ID": "JBLR-LIB-00001495",
-  "next_LIB_FILE_ID": "JBLR-LIB-00001496",
-  "allocated_id_slots": 1495,
+  "high_watermark_LIB_FILE_ID": "JBLR-LIB-00001501",
+  "next_LIB_FILE_ID": "JBLR-LIB-00001502",
+  "allocated_id_slots": 1501,
   "segments": [
     {
       "range": "JBLR-LIB-00000001..00000095",
@@ -618,6 +618,12 @@
       "count": 9,
       "path": "library/07_biblioteca/v2/index/JBLR_CENTRAL_LIBRARY_INDEX_DELTA_00001487_00001495_v1.json",
       "role": "DOCUMENTARY_PRIVATE_CUSTODY_REDACTED_PUBLIC_CATALOG"
+    },
+    {
+      "range": "JBLR-LIB-00001496..00001501",
+      "count": 6,
+      "path": "library/07_biblioteca/v2/index/JBLR_CENTRAL_LIBRARY_INDEX_DELTA_00001496_00001501_v1.json",
+      "role": "DOCUMENTARY_PRIVATE_CUSTODY_REDACTED_PUBLIC_CATALOG"
     }
   ],
   "retired_duplicate_ids": [
@@ -637,7 +643,7 @@
       "physical_duplicate_state": "LOGICAL_DUPLICATE_RETIRED_PHYSICAL_REPRESENTATION_PRESERVED_NO_HASHLESS_DELETION"
     }
   ],
-  "known_active_allocated_slots_excluding_retired": 1492,
+  "known_active_allocated_slots_excluding_retired": 1498,
   "identity_rules": {
     "rediscovery_does_not_create_new_identity": true,
     "human_copy_does_not_create_new_LIB_FILE_ID": true,
@@ -649,5 +655,5 @@
   },
   "history_policy": "APPEND_ONLY",
   "previous_flat_index_record_count_95": "HISTORICAL_BASE_COUNT_NOT_CURRENT_HIGH_WATERMARK",
-  "last_transaction": "JBLR-07-DELEGATED-20261219-00001487-00001495"
+  "last_transaction": "JBLR-07-DELEGATED-20261219-00001496-00001501"
 }
