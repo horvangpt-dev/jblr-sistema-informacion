@@ -1,0 +1,58 @@
+{
+  "schema_version": "2.2.0",
+  "index_name": "JBLR_CENTRAL_LIBRARY_SEGMENT",
+  "authority": "07_LIBRARY_FINAL_IDENTITY_AUTHORITY",
+  "actor": "DOT::BIBLIOTECA07_DELEGADA",
+  "transaction_reference": "JBLR-07-DELEGATED-20261219-00001514-00001522",
+  "range": "JBLR-LIB-00001514..00001522",
+  "count": 9,
+  "private_register": "DRIVE_PRIVATE_REGISTER_NO_PUBLIC_LINKS",
+  "scope": "DOCUMENTARY_CATALOG_ONLY",
+  "records": [
+    {
+      "LIB_FILE_ID": "JBLR-LIB-00001514",
+      "status": "CATALOGUED_DOCUMENTARY_PRIVATE",
+      "public_access": false
+    },
+    {
+      "LIB_FILE_ID": "JBLR-LIB-00001515",
+      "status": "CATALOGUED_DOCUMENTARY_PRIVATE",
+      "public_access": false
+    },
+    {
+      "LIB_FILE_ID": "JBLR-LIB-00001516",
+      "status": "CATALOGUED_DOCUMENTARY_PRIVATE",
+      "public_access": false
+    },
+    {
+      "LIB_FILE_ID": "JBLR-LIB-00001517",
+      "status": "CATALOGUED_DOCUMENTARY_PRIVATE",
+      "public_access": false
+    },
+    {
+      "LIB_FILE_ID": "JBLR-LIB-00001518",
+      "status": "CATALOGUED_DOCUMENTARY_PRIVATE",
+      "public_access": false
+    },
+    {
+      "LIB_FILE_ID": "JBLR-LIB-00001519",
+      "status": "CATALOGUED_DOCUMENTARY_PRIVATE",
+      "public_access": false
+    },
+    {
+      "LIB_FILE_ID": "JBLR-LIB-00001520",
+      "status": "CATALOGUED_DOCUMENTARY_PRIVATE",
+      "public_access": false
+    },
+    {
+      "LIB_FILE_ID": "JBLR-LIB-00001521",
+      "status": "CATALOGUED_DOCUMENTARY_PRIVATE",
+      "public_access": false
+    },
+    {
+      "LIB_FILE_ID": "JBLR-LIB-00001522",
+      "status": "CATALOGUED_DOCUMENTARY_PRIVATE",
+      "public_access": false
+    }
+  ]
+}
